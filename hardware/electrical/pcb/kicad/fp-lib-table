@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "monstrinho")(type "KiCad")(uri "${KIPRJMOD}/monstrinho.pretty")(options "")(descr "Footprints do projeto"))
+)

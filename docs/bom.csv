@@ -1,0 +1,31 @@
+codigo,item,especificacao,qtd,versao,custo_unit_estimado_brl,observacao
+E-01,ESP32 DevKit V1,WROOM-32 30 pinos (fileiras a 25.4 mm),1,ambas,30,confira a distancia entre fileiras antes de comprar
+E-02,Display OLED,SSD1306 0.96in 128x64 I2C 4 pinos (GND VCC SCL SDA),2,ambas,15,os dois no endereco 0x3C
+E-03,Amplificador I2S,MAX98357A,1,ambas,15,
+E-04,Alto-falante,40 mm 4-8 ohm 2-3 W,1,ambas,6,
+E-05,Servo,SG90 com bracos (simples e duplo) e parafusos,4,ambas,9,cabeca boca braco E braco D
+E-07,Bateria,18650 Li-ion 2600-3000 mAh com protecao,1,ambas,20,
+E-08,Suporte bateria,1x18650 com fios,1,ambas,3,
+E-09,Carregador,TP4056 USB-C com protecao (28x17 mm),1,ambas,4,
+E-10,Boost 5V,MT3608 2A (ajustar 5.1 V),1,ambas,4,
+E-11,Chave liga/desliga,Gangorra KCD11 (recorte 13x19 mm),1,ambas,1.5,
+E-12,Botao,Tatil 12x12x7.3 mm com capa redonda,3,ambas,0.8,
+E-13,Capacitor,Eletrolitico 1000 uF 10 V (D10 mm),1,ambas,1,
+E-14,Resistor,100k 1/4 W,2,ambas,0.1,divisor da bateria
+E-15,Capacitor,100 nF ceramico,1,ambas,0.1,
+E-16,Fita de cobre adesiva,6 mm x 20 cm,1,ambas,3,toque cabeca e barriga
+E-17,Cabos,Jumper femea-femea 20 cm (40 vias),1,ambas,8,olhos e conexoes da cabeca
+E-18,PCB placa-mae,2 camadas 85x56 mm THT,1,pcb,6,Gerber em hardware/electrical/pcb
+E-19,Barra de pinos femea,2.54 mm 1x15 (2) + 1x7 (1),1,pcb,3,
+E-20,Barra de pinos macho,2.54 mm 40 vias,1,pcb,1,
+E-21,Placa perfurada,5x7 cm,1,sem-pcb,3,barramento
+E-22,Fios,AWG26 silicone 6 cores,1,sem-pcb,8,
+E-23,Termorretratil,Kit variado,1,ambas,3,
+F-01,Parafuso,M2x8 auto-atarraxante,20,ambas,0.15,
+F-02,Parafuso,M2x10 auto-atarraxante,4,ambas,0.15,cabeca
+F-03,Parafuso + porca,M3x10,6,ambas,0.3,base
+F-04,Parafuso,M3x6,4,ambas,0.2,PCB
+F-05,Parafuso,M3x12,1,ambas,0.3,eixo da boca
+L-01,Chapa MDF,3 mm 400x600 mm,0.5,ambas,10,uma chapa rende 2 corpos
+L-02,Chapa acrilico,fume 3 mm 75x30 mm,1,ambas,3,lentes
+P-01,Filamento,PLA verde ~110 g + preto ~25 g + cinza/branco ~40 g,1,ambas,18,
